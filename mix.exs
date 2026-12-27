@@ -42,7 +42,7 @@ defmodule RawPing.MixProject do
     [
       licenses: ["MIT"],
       links: %{"GitHub" => @source_url},
-      maintainers: ["awksedgreep"],
+      maintainers: ["Mark Cotner"],
       files: ~w(lib .formatter.exs .iex.exs mix.exs README.md LICENSE CHANGELOG.md)
     ]
   end
